@@ -215,5 +215,45 @@
 - [ ] بررسی فضای رک، عمق رک و ظرفیت تحمل وزن
 - [ ] بررسی هزینه برق و نگهداری سرورهای قدیمی
 - [ ] تأیید طراحی تابلو، ارت و حفاظت برق توسط برق‌کار متخصص
+- [ ] 
+## ۱۳. آزمایشگاه رایانش امن
+
+### نرم‌افزارهای جرم‌یابی موبایل و رایانه
+
+- PC-3000
+- GrayKey
+- Cellebrite Inseyets / UFED
+- Oxygen Forensic Detective
+- Cellebrite Physical Analyzer
+- Magnet AXIOM
+- X-Ways Forensics
+- EnCase Forensic
+- Autopsy
+- Plaso
+
+### تجهیزات تصویربرداری و حفظ شواهد
+
+- Write Blocker
+- Forensic Imaging
+- Tableau
+- Atola
+
+### نرم‌افزارهای تحلیل شبکه و رخدادها
+
+- Wireshark
+- Zeek
+- Velociraptor
+- NetworkMiner
+
+### سخت‌افزارها و پلتفرم‌های آموزشی
+
+- Raspberry Pi
+- Flipper Zero
+- Shodan
+- Hack The Box
+- TryHackMe
+- Burp Suite Professional
+- Metasploit Pro
+- Artex
 - [ ] تعیین محل تجهیزات رفاهی و مدار برق جدا از سرورها
 - [ ] تعیین مسئول تأیید و آزمون ایمنی پیش از برق‌دار کردن تجهیزات
