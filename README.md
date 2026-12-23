@@ -520,5 +520,20 @@ Before placing the final purchase order:
 - Request a consolidated bill of materials with exact model numbers,
   quantities, accessories and manufacturer part numbers.
 
-No purchase order may be issued until the supplier
+## 23. Starlink Internet Connectivity
+
+| Equipment | Quantity | Minimum Specifications / Requirements |
+|---|---:|---|
+| Complete Starlink Kit | 1 | Satellite dish, compatible router, power supply, power cable, dish-to-router cable, and mounting hardware |
+| Ethernet Adapter | 1 | Required only if not integrated into the selected Starlink model |
+| Outdoor Mounting Kit | 1 | Compatible with the selected dish and installation site |
+| Weatherproof Cable Entry Kit | 1 | Suitable for outdoor-to-indoor cable routing |
+
+### Procurement Requirements
+
+- Confirm Starlink service availability and legal authorization at the university site.
+- Include all cables and accessories required for installation.
+- Verify Ethernet connectivity to the laboratory's core router.
+- Include installation, activation, and subscription costs in the procurement plan.
+- Confirm that the selected kit and accessories are mutually compatible.No purchase order may be issued until the supplier
 confirms the complete BOM and system compatibility in writing.
